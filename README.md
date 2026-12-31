@@ -59,6 +59,6 @@ npm run art:cut        # cuts them into public/pond, replacing the drawn art
 
 ## Credits
 
-The visual style is inspired by [playwithvivian.com](https://playwithvivian.com/). The code and art here were made separately. Built with [Claude Code](https://claude.com/claude-code).
+The visual style is inspired by [playwithvivian.com](https://playwithvivian.com/). The code and art here were made separately.
 
 Fonts: [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) and [Geist](https://vercel.com/font), both under the SIL Open Font License.
